@@ -1,1 +1,17 @@
+VERSION="2.0.0"
+ACCOUNTS=["GDP2FE373JOKEZPXBIQPK7PWNF62CFCS4MJ2PBJKMQQKUGLTYQGTEQKK"]
+
+[DOCUMENTATION]
+ORG_NAME="Salute Token"
+ORG_URL="https://KULLANICIADI.github.io/token-bilgi/"
+ORG_DESCRIPTION="Token projesinin kisa aciklamasi."
+
+[[CURRENCIES]]
+code="Salute"
+issuer="GDP2FE373JOKEZPXBIQPK7PWNF62CFCS4MJ2PBJKMQQKUGLTYQGTEQKK"
+display_decimals=2
+name="Salute"
+desc="It is used to run applications within a closed system—designed for users to conduct transactions among themselves—and to obtain these applications free of charge."
+image="https://github.com/larnexdedubas/salute/blob/main/.well-known/logo.png"
+status="live"
 
